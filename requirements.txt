@@ -1,3 +1,6 @@
 langgraph
 langchain-core
 pytest
+streamlit
+requests
+pandas
